@@ -1,1 +1,1 @@
-# CamelCase-ALGO
+# CamelCase-ALGO.This code counts the number of words in a CamelCase string by starting with 1 for the first word and incrementing the count for each uppercase letter found. The Main method reads the input string, calls camelcase, and writes the resulting word count to the output.
